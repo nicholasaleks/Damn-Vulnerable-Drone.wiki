@@ -17,33 +17,4 @@ Simulator | Gazebo provides a richly detailed 3D world where the physics of dron
 QGroundControl (optional) | QGroundControl is used for mission planning, UAV configuration, real-time monitoring, and data analysis. Users can create flight paths, adjust UAV settings, and monitor telemetry data during flights. It supports various UAV platforms and provides tools for safe and efficient UAV operations.Note: QGroundControl will only work on x86 architecture. Which is why it is an optional component for Damn Vulnerable Drone. | 10.13.0.6 | -
 
 <div class="alert alert-warning" style="box-sizing: border-box; font-size: 0.875rem; --bs-alert-bg: #fff7e6; --bs-alert-padding-x: 1rem; --bs-alert-padding-y: 1rem; --bs-alert-margin-bottom: 1rem; --bs-alert-color: #805a00; --bs-alert-border-color: #fff0cc; --bs-alert-border: 1px solid #fff0cc; --bs-alert-border-radius: 0.25rem; position: relative; padding: 16px; margin-bottom: 16px; color: rgb(128, 90, 0); background-color: rgb(255, 247, 230); border-color: rgb(255, 240, 204); border-style: solid; border-width: 1px; border-image: none 100% / 1 / 0 stretch; border-radius: 4px; letter-spacing: 0.0178571em; font-family: Roboto, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, &quot;Noto Sans&quot;, &quot;Liberation Sans&quot;, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Note: Wireless IP Addresses will only be set if wireless mode is enabled.</div>As shown in the diagram, the Damn Vulnerable Drone architecture consists of the following 4 core components:
-
-Component	Description	Docker IP	Wireless IP
-Flight Controller	This is the brain of the drone, running the ArduPilot firmware to simulate a drone's flight controls. It interacts with the Gazebo simulator through a Gazebo driver, allowing it to process virtual sensor data and respond as if it were flying in the real world.	
-10.13.0.2
-
--
-
-Companion Computer	The Companion Computer (attached to the drone) handles higher-level processing tasks that are too complex for the flight controller. It manages wireless networking, telemetry logs, facilitates camera streaming for surveillance or reconnaissance, and interfaces with guidance systems for autonomous operations.	
-10.13.0.3
-
-192.168.13.1
-
-Ground Control Station	This component acts as the remote pilot's interface, providing mission planning capabilities, flight mapping, video streaming, and joystick control inputs. It communicates with the flight controller and companion computer over a simulated wireless MAVLink connection.	
-10.13.0.4
-
-192.168.13.14
-
-Simulator	Gazebo provides a richly detailed 3D world where the physics of drone flight are accurately modeled. This allows for realistic simulations of how the drone would react to control inputs and environmental factors. It’s here that the rotors spin, and the virtual drone takes to the skies, all under the watchful control of the [Simulator Management Web Console](http://localhost:8000/).
-Warning: Try not to target the simulator directly as this may break Damn Vulnerable Drone
-10.13.0.5
-
--
-
-QGroundControl (optional)	QGroundControl is used for mission planning, UAV configuration, real-time monitoring, and data analysis. Users can create flight paths, adjust UAV settings, and monitor telemetry data during flights. It supports various UAV platforms and provides tools for safe and efficient UAV operations.
-Note: QGroundControl will only work on x86 architecture. Which is why it is an optional component for Damn Vulnerable Drone.
-10.13.0.6
-
--
-
-Note: Wireless IP Addresses will only be set if wireless mode is enabled.`
+`
