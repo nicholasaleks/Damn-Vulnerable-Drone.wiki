@@ -7,7 +7,7 @@ Below is a high-level overview of the Damn Vulnerable Drone architecture:
 
 ![image](https://github.com/user-attachments/assets/8a7cefa0-99e3-4d4f-8f7f-ed33d9dc8c43)
 
-<p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem; color: rgb(66, 66, 66); font-family: Roboto, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, &quot;Noto Sans&quot;, &quot;Liberation Sans&quot;, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">As shown in the diagram, the Damn Vulnerable Drone architecture consists of the following 4 core components:</p>
+`<p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem; color: rgb(66, 66, 66); font-family: Roboto, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, &quot;Noto Sans&quot;, &quot;Liberation Sans&quot;, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">As shown in the diagram, the Damn Vulnerable Drone architecture consists of the following 4 core components:</p>
 Component | Description | Docker IP | Wireless IP
 -- | -- | -- | --
 Flight Controller | This is the brain of the drone, running the ArduPilot firmware to simulate a drone's flight controls. It interacts with the Gazebo simulator through a Gazebo driver, allowing it to process virtual sensor data and respond as if it were flying in the real world. | 10.13.0.2 | -
@@ -46,4 +46,4 @@ Note: QGroundControl will only work on x86 architecture. Which is why it is an o
 
 -
 
-Note: Wireless IP Addresses will only be set if wireless mode is enabled.
+Note: Wireless IP Addresses will only be set if wireless mode is enabled.`
