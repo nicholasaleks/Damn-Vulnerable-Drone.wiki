@@ -7,17 +7,20 @@ Understanding the DVD Simulator's interface is crucial for effective navigation 
 
 The focal point of your interaction, displaying the drone and its environment in real time. Here, you'll control and observe the drone's operations.
 
-Reset Simulator Button:
+**Reset Simulator Button:**
+
 Resets the simulator to its initial state, ideal for starting fresh experiments or resetting after the drone crashes.
 
 ![image](https://github.com/user-attachments/assets/10f19b8e-c36a-4220-bb1d-b2717858bdbf)
 
-Pause Simulator Button:
+**Pause Simulator Button:**
+
 Halts the simulation, allowing for paused observation and planning without losing progress.
 
 ![image](https://github.com/user-attachments/assets/1288ceda-aed0-42f0-8198-954b8f67a9a7)
 
-Reset Camera Button:
+**Reset Camera Button:**
+
 Clicking this eyeball icon resets the camera to the default view in the Main Simulator Window, helpful for regaining orientation.
 
 ![image](https://github.com/user-attachments/assets/91dade25-f545-43b8-9cd6-57ef56d0b633)
@@ -25,21 +28,25 @@ Clicking this eyeball icon resets the camera to the default view in the Main Sim
 # Camera Navigation
 Camera control and observation within the virtual environment is essential. Use the following controls in the Main Simulator Window for a great 3D experience:
 
-Pan (Left Click + Drag):
+**Pan (Left Click + Drag):**
+
 Click and drag with the left mouse button to move the view horizontally or vertically.
 
-Rotate (Shift + Left Click + Drag):
+**Rotate (Shift + Left Click + Drag):**
+
 Hold Shift and drag with the left mouse button to rotate the view, offering a 360-degree perspective of the drone's environment.
 
-Zoom In/Out (Scroll Wheel):
+**Zoom In/Out (Scroll Wheel):**
+
 Scroll up to zoom in for a closer look, or scroll down to zoom out and see more of the environment.
 
-Launching QGround Control
+# Launching QGround Control
 QGroundControl is an open-source ground control station (GCS) software that allows users to plan, control, and monitor unmanned aerial vehicles (UAVs). It provides real-time flight data, mission planning, and an intuitive interface for managing UAV operations.
 
 Click "Launch QGroundControl" button on the Simulators Side Nav Bar
 
-# Launch QGroundControl
+![image](https://github.com/user-attachments/assets/6a9b40f5-e2b7-41c4-9626-e32b91af7d74)
+
 QGroundControl is used for mission planning, UAV configuration, real-time monitoring, and data analysis. Users can create flight paths, adjust UAV settings, and monitor telemetry data during flights. It supports various UAV platforms and provides tools for safe and efficient UAV operations.
 
 ### Potential Launch Issues
