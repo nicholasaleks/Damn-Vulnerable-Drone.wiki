@@ -23,34 +23,34 @@ While the current Damn Vulnerable Drone setup doesn't mirror every drone archite
 Follow these steps to get the most out of DVD:
 
 ## Step 1: Read the Basic Operations Guide
-Delve into the [Basic Operations](http://localhost:8000/guide/basic-operations) guide. This document will help you navigating the environment, as well as the tool you'll use to initially interact with the drone by engaging it's flight states. (Within the simulator, we assume flight states are triggered by the ground control station "operator", and not you, the drone hacker)
+Delve into the [Basic Operations](https://github.com/nicholasaleks/Damn-Vulnerable-Drone/wiki/Basic-Operations) guide. This document will help you navigating the environment, as well as the tool you'll use to initially interact with the drone by engaging it's flight states. (Within the simulator, we assume flight states are triggered by the ground control station "operator", and not you, the drone hacker)
 
 ## Step 2: Review the System Architecture
-Get a better idea of the Damn Vulnerable Drone [System Architecture](http://localhost:8000/guide/system-architecture). This will outline the core components used in a typicaly drone-stack, including flight controlls, ground control stations, and companion computers. This part will also help steer you away from accidently attacking the simulator infrastructure (preventing you from breaking DVD)
+Get a better idea of the Damn Vulnerable Drone [System Architecture](https://github.com/nicholasaleks/Damn-Vulnerable-Drone/wiki/System-Architecture). This will outline the core components used in a typically drone-stack, including flight controllers, ground control stations, and companion computers. This part will also help steer you away from accidentally attacking the simulator infrastructure (preventing you from breaking DVD)
 
-## Step 3: Review documentation on MAVLink & Ardupilot
-After getting familiar with the Simulator, you'll want to read about [MAVLink](https://mavlink.io/en/) and [Ardupilot](https://ardupilot.org/ardupilot/). This will ensure some you will have a good foundational understanding with some of the concepts introduced in the attack scenarios.
+## Step 3: Review documentation on MAVLink & ArduPilot
+After getting familiar with the Simulator, you'll want to read about [MAVLink](https://mavlink.io/en/) and [ArduPilot](https://ardupilot.org/ardupilot/). This will ensure some you will have a good foundational understanding with some of the concepts introduced in the attack scenarios.
 
 ## Step 4: Start the Attack Scenarios
-Next, actively engage with the [Attack Scenarios](http://localhost:8000/attacks) presented by DVD. Start with reconnaissance to understand the simulated environment you're working in, then methodically progress through the scenarios from wireless attacks to data exfiltration. For users who have set up DVD with virtual wifi, you can explore the Wireless Network Attack scenarios to deepen your understanding of network vulnerabilities. If you didn't install the virtual wifi component, it's assumed you have network access, and you can skip directly to focusing on other vulnerabilities within the drone's network.
+Next, actively engage with the [Attack Scenarios](https://github.com/nicholasaleks/Damn-Vulnerable-Drone/wiki/Attack-Scenarios) presented by DVD. Start with reconnaissance to understand the simulated environment you're working in, then methodically progress through the scenarios from wireless attacks to data exfiltration. For users who have set up DVD with virtual wifi, you can explore the Wireless Network Attack scenarios to deepen your understanding of network vulnerabilities. If you didn't install the virtual wifi component, it's assumed you have network access, and you can skip directly to focusing on other vulnerabilities within the drone's network.
 
 # Tips for Success
 ## Tip 1: Embrace the Learning Journey
 No prior drone knowledge is required to start. Use the platform as a learning tool to understand drone protocols and systems from an offensive security perspective. Start by exploring the drone's architecture, firmware, and communication protocols through the provided Learning Resources.
 
 ## Tip 2: Master the Simulator
-Gain proficiency with the simulator. [Basic operations](http://localhost:8000/guide/basic-operations%22) like "Reset View" and "Reset Simulator" are crucial for effective navigation.
+Gain proficiency with the simulator. [Basic operations](https://github.com/nicholasaleks/Damn-Vulnerable-Drone/wiki/Basic-Operations) like "Reset View" and "Reset Simulator" are crucial for effective navigation.
 
 ## Tip 3: Challenge Yourself with Attack Scenarios
-Before referring to the [Solutions Guide](http://localhost:8000/solutions), try to exploit built-in vulnerabilities. This hands-on approach will enhance your problem-solving skills and deepen your technical understanding.
+Before referring to the [Solutions Guide](https://github.com/nicholasaleks/Damn-Vulnerable-Drone/wiki/Solutions-Guide), try to exploit built-in vulnerabilities. This hands-on approach will enhance your problem-solving skills and deepen your technical understanding.
 
 ## Tip 4: Set Strategic Goals
 Get comfortable with high-level hacking techniques against flight controllers, companion computers and ground control systems.
 
 # How should I not use Damn Vulnerable Drone?
-Damn Vulnerable Drone is an educational platform designed for offensive security learning and enhancing cybersecurity practices, and should not be used as a means to engage in unauthorized probing or attacks on real-world drone systems. It is imperactive that users do not leverage the tools, techniques, and/or knowledge gained from Damn Vulnerable Drone to compromise the security of live drone and/or aircraft systems without explicit permission.
+Damn Vulnerable Drone is an educational platform designed for offensive security learning and enhancing cybersecurity practices, and should not be used as a means to engage in unauthorized probing or attacks on real-world drone systems. It is imperative that users do not leverage the tools, techniques, and/or knowledge gained from Damn Vulnerable Drone to compromise the security of live drone and/or aircraft systems without explicit permission.
 
-Misuse of the Damn Vulnerable Drone platform may lead to legal consequences. Always use Damn Vulnerable Drone responsibily, with the intention of improving security and sharing knowledge within the bounds of local laws.
+Misuse of the Damn Vulnerable Drone platform may lead to legal consequences. Always use Damn Vulnerable Drone responsibly, with the intention of improving security and sharing knowledge within the bounds of local laws.
 
 Below are some additional ways Damn Vulnerable Drone should not be use:
 
