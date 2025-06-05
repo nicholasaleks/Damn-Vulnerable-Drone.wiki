@@ -1,5 +1,4 @@
 [Home](/nicholasaleks/Damn-Vulnerable-Drone/wiki)
-
 - [Getting Started](/nicholasaleks/Damn-Vulnerable-Drone/wiki#getting-started)
 - [What is Damn Vulnerable Drone?](/nicholasaleks/Damn-Vulnerable-Drone/wiki#what-is-damn-vulnerable-drone)
 - [Why was it built?](/nicholasaleks/Damn-Vulnerable-Drone/wiki#why-was-it-built)
