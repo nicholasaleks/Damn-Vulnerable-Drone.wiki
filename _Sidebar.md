@@ -50,3 +50,13 @@
     - [Camera Feed ROS Topic Flooding](/nicholasaleks/Damn-Vulnerable-Drone/wiki/ROS-Topic-Flood-Attack)
     - [Denial-of-Takeoff](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Denial-of-Takeoff)
     - [Communication Link Flooding](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Communication-Link-Flooding)
+  - Injection
+    - [Ground Control Station Spoofing](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Ground-Control-ARP-Spoofing)
+    - [Camera Gimbal Takeover](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Camera-Gimbal-Takeover)
+    - [GPS Data Injection](/nicholasaleks/Damn-Vulnerable-Drone/wiki/GPS-Data-Injection)
+    - [Return to Home Point Override](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Change-Return-to-Home-Point)
+    - [Companion Computer Web UI Login Brute Force](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Companion-Computer-Web-UI-Login-Brute-Force)
+    - [Waypoint Injection](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Waypoint-Injection)
+    - [Companion Computer Takeover](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Companion-Computer-Takeover)
+    - [MAVLink Injection Attack](/nicholasaleks/Damn-Vulnerable-Drone/wiki/MAVLink-Injection-Attack)
+    - [Flight Mode Injection](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Flight-Mode-Injection)
