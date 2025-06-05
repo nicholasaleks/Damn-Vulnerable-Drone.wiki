@@ -1,4 +1,3 @@
-
 - [Home](/nicholasaleks/Damn-Vulnerable-Drone/wiki)
   - [Getting Started](/nicholasaleks/Damn-Vulnerable-Drone/wiki#getting-started)
   - [What is Damn Vulnerable Drone?](/nicholasaleks/Damn-Vulnerable-Drone/wiki#what-is-damn-vulnerable-drone)
@@ -76,3 +75,17 @@
   - Firmware Attacks
     - [Firmware Modding](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Firmware-Modding)
     - [Firmware Decompile](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Firmware-Decompile)
+
+- Learning Resources
+  - [Aircrack-ng](https://www.aircrack-ng.org/)
+  - [Wireshark](https://www.wireshark.org/)
+  - [MAVLink](https://mavlink.io/)
+  - [MAVProxy](https://ardupilot.org/mavproxy/)
+  - [ArduPilot](https://ardupilot.org/)
+  - [ArduCopter](https://ardupilot.org/copter/)
+  - [PX4](https://px4.io/)
+  - [ROS](https://www.ros.org/)
+  - [Dronecode](https://www.dronecode.org/)
+  - [QGroundControl](https://docs.qgroundcontrol.com/)
+  - [Nmap](https://nmap.org/)
+  - [GNU Radio](https://www.gnuradio.org/)
