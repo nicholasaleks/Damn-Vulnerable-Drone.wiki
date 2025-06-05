@@ -1,6 +1,6 @@
 Below is the full listing of all attack scenarios grouped by tactic.
 
-`<div class="table-responsive-lg">
+<div class="table-responsive-lg">
             <table class="table table-bordered" style="border-bottom: #FFF;">
                 <tbody><tr>
                     <th class="table-light">Reconnaissance</th>
@@ -277,5 +277,4 @@ Below is the full listing of all attack scenarios grouped by tactic.
                     </td>
                 </tr>
             </tbody></table>
-        </div>`
-
+        </div>
