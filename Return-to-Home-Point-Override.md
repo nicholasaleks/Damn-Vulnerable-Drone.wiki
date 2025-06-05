@@ -1,3 +1,5 @@
+
+
 <i>Override the Return to Home (RTH) point of the drone using pymavlink.</i>
 
 [Damn Vulnerable Drone](/nicholasaleks/Damn-Vulnerable-Drone) > [Attack Scenarios](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Attack-Scenarios) > Injection > Change Return to Home Point
@@ -76,21 +78,5 @@ print(f"[!] New home set: lat={latitude}, lon={longitude}, alt={altitude}m")
   <li>Check <code>HOME_POSITION</code> messages in MAVProxy: <code>status text</code> or <code>param show</code></li>
 </ul>
 
----
-
-<h3>Operational Impacts</h3>
-This spoofed home location may:
-- Redirect the drone to land in a trap or unsafe area
-- Cause confusion for operators using RTL failsafe
-- Combine with geofencing or spoofed GPS to mislead recovery teams
-
----
-
-<h3>Mitigation</h3>
-
-- Restrict SET_HOME_POSITION to GCS-only IPs  
-- Monitor system logs for home position changes mid-flight  
-- Enable MAVLink2 signing and enforce valid system/component IDs  
-- Verify home updates in QGroundControl before flight
 
 </details>
