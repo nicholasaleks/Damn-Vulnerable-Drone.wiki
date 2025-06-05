@@ -1,6 +1,5 @@
-[Damn Vulnerable Drone](/nicholasaleks/Damn-Vulnerable-Drone) > [Attack Scenarios](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Attack-Scenarios) > [Reconnaissance](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Attack-Scenarios/Reconnaissance) > Wifi Analysis & Cracking
-
 _Breaking WiFi security to gain unauthorized access to the drone network._
+[Damn Vulnerable Drone](/nicholasaleks/Damn-Vulnerable-Drone) > [Attack Scenarios](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Attack-Scenarios) > [Reconnaissance](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Attack-Scenarios/Reconnaissance) > Wifi Analysis & Cracking
 
 # Description
 To penetrate and analyze the security of wireless networks by identifying vulnerabilities in Wi-Fi encryption and authentication mechanisms. This involves capturing network traffic to crack the network's password and gain unauthorized access to the network's data and devices connected to it.
