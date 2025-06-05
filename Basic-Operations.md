@@ -60,6 +60,8 @@ Note: Damn Vulnerable Drone does not need to use QGroundControl to function. An 
 # Flight State Buttons
 Damn Vulnerable Drone encompasses a range of flight states that are essential for simulating real-world drone operations, crucial for constructing a variety of drone hacking scenarios.
 
+![image](https://github.com/user-attachments/assets/7ae4eafb-d5a5-4b3f-b403-ac58a5a55d33)
+
 The ability to simulate these various flight states is fundamental in DVD, as it allows users to test and exploit different aspects of drone operations. By understanding how a drone behaves in each state, offensive security professionals can better strategize their attack vectors, identify weaknesses in the system, and develop measures to mitigate potential security threats in real-world drone systems.
 
 These states include:
@@ -79,5 +81,4 @@ Simulates the drone's emergency protocols, automatically returning to a home loc
 5. Post-Flight Data Processing
 This state involves the handling of all data collected during the flight, including telemetry and logs, making it an important phase for understanding data exfiltration and integrity attacks.
 
-![image](https://github.com/user-attachments/assets/7ae4eafb-d5a5-4b3f-b403-ac58a5a55d33)
 
