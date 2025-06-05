@@ -1,5 +1,0 @@
-- [Getting Started](/nicholasaleks/Damn-Vulnerable-Drone/wiki)
-- [Basic Operations](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Basic-Operations)
-- [System Architecture](/nicholasaleks/Damn-Vulnerable-Drone/wiki/System-Architecture)
-- [Attack Scenarios](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Attack-Scenarios)
-- [Learning Resources](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Learning-Resources)
