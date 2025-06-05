@@ -22,9 +22,9 @@ In Damn Vulnerable Drone, we’ll extract the running firmware binary used by th
 
 ### Step 1. Locate the ArduPilot SITL Firmware Binary
 
-Access the `ardupilot` Docker container:
+Access the `flight-controller` Docker container:
 
-<pre><code class="code mb-3 mt-3">docker exec -it ardupilot bash</code></pre>
+<pre><code class="code mb-3 mt-3">docker exec -it flight-controller bash</code></pre>
 
 Search for the `arducopter` binary:
 
