@@ -26,7 +26,7 @@ Follow the [Firmware Decompile](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Firmwa
 
 In the DVD Docker environment:
 
-<pre><code class="code mb-3 mt-3">docker exec -it ardupilot bash
+<pre><code class="code mb-3 mt-3">docker exec -it flight-controller bash
 cd /opt/ardupilot/ArduCopter</code></pre>
 
 Identify a logic control point to backdoor. Common choices include:
