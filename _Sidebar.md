@@ -26,6 +26,10 @@
 
 - [Attack Scenarios](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Attack-Scenarios)
   - Reconnaissance
+    - [Drone Discovery](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Drone-Discovery)
+    - [Companion Computer Detection](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Companion-Computer-Detection)
+    - [Ground Control Station Discovery](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Ground-Control-Station-Discovery)
+    - [Drone GPS & Telemetry Detection](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Drone-GPS-&-Telemetry-Detection)
+    - [Packet Sniffing](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Packet-Sniffing)
     - [Protocol Fingerprinting](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Protocol-Fingerprinting)
     - [Wifi Analysis & Cracking](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Wifi-Analysis-&-Cracking)
-
