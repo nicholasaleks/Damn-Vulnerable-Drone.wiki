@@ -1,3 +1,4 @@
+
 - [Home](/nicholasaleks/Damn-Vulnerable-Drone/wiki)
   - [Getting Started](/nicholasaleks/Damn-Vulnerable-Drone/wiki#getting-started)
   - [What is Damn Vulnerable Drone?](/nicholasaleks/Damn-Vulnerable-Drone/wiki#what-is-damn-vulnerable-drone)
@@ -26,13 +27,14 @@
 
 - [Attack Scenarios](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Attack-Scenarios)
   - Reconnaissance
+    - [Protocol Fingerprinting](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Protocol-Fingerprinting)
+    - [Wifi Analysis & Cracking](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Wifi-Analysis-&-Cracking)
     - [Drone Discovery](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Drone-Discovery)
     - [Companion Computer Detection](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Companion-Computer-Detection)
     - [Ground Control Station Discovery](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Ground-Control-Station-Discovery)
-    - [Drone GPS & Telemetry Detection](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Drone-GPS-&-Telemetry-Detection)
     - [Packet Sniffing](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Packet-Sniffing)
-    - [Protocol Fingerprinting](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Protocol-Fingerprinting)
-    - [Wifi Analysis & Cracking](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Wifi-Analysis-&-Cracking)
+    - [Drone GPS & Telemetry Detection](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Drone-GPS-&-Telemetry-Detection)
+
   - Protocol Tampering
     - [Attitude Spoofing](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Attitude-Spoofing)
     - [Battery Spoofing](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Battery-Spoofing)
@@ -42,21 +44,35 @@
     - [Satellite Spoofing](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Satellite-Spoofing)
     - [VFR HUD Spoofing](/nicholasaleks/Damn-Vulnerable-Drone/wiki/VFR-HUD-Spoofing)
     - [System Status Spoofing](/nicholasaleks/Damn-Vulnerable-Drone/wiki/System-Status-Spoofing)
+
   - Denial of Service
     - [Wifi Deauth Attack](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Wifi-Deauth-Attack)
     - [Geofencing Attack](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Geofencing-Attack)
-    - [GPS Offset Glitching](/nicholasaleks/Damn-Vulnerable-Drone/wiki/GPS-Offset-Attack)
-    - [Flight Termination](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Flight-Termination-Attack)
-    - [Camera Feed ROS Topic Flooding](/nicholasaleks/Damn-Vulnerable-Drone/wiki/ROS-Topic-Flood-Attack)
+    - [GPS Offset Glitching](/nicholasaleks/Damn-Vulnerable-Drone/wiki/GPS-Offset-Glitching)
+    - [Flight Termination](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Flight-Termination)
+    - [Camera Feed ROS Topic Flooding](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Camera-Feed-ROS-Topic-Flooding)
     - [Denial-of-Takeoff](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Denial-of-Takeoff)
     - [Communication Link Flooding](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Communication-Link-Flooding)
+
   - Injection
-    - [Ground Control Station Spoofing](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Ground-Control-ARP-Spoofing)
+    - [Ground Control Station Spoofing](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Ground-Control-Station-Spoofing)
     - [Camera Gimbal Takeover](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Camera-Gimbal-Takeover)
     - [GPS Data Injection](/nicholasaleks/Damn-Vulnerable-Drone/wiki/GPS-Data-Injection)
-    - [Return to Home Point Override](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Change-Return-to-Home-Point)
-    - [Companion Computer Web UI Login Brute Force](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Companion-Computer-Web-UI-Login-Brute-Force)
+    - [Return to Home Point Override](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Return-to-Home-Point-Override)
     - [Waypoint Injection](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Waypoint-Injection)
+    - [Companion Computer Web UI Login Brute Force](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Companion-Computer-Web-UI-Login-Brute-Force)
     - [Companion Computer Takeover](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Companion-Computer-Takeover)
     - [MAVLink Injection Attack](/nicholasaleks/Damn-Vulnerable-Drone/wiki/MAVLink-Injection-Attack)
     - [Flight Mode Injection](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Flight-Mode-Injection)
+
+  - Exfiltration
+    - [FTP Eavesdropping](/nicholasaleks/Damn-Vulnerable-Drone/wiki/FTP-Eavesdropping)
+    - [Parameter Extraction](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Parameter-Extraction)
+    - [Wifi Client Data Leak](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Wifi-Client-Data-Leak)
+    - [Flight Log Extraction](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Flight-Log-Extraction)
+    - [Camera Feed Eavesdropping](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Camera-Feed-Eavesdropping)
+    - [Mission Extraction](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Mission-Extraction)
+
+  - Firmware Attacks
+    - [Firmware Modding](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Firmware-Modding)
+    - [Firmware Decompile](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Firmware-Decompile)
