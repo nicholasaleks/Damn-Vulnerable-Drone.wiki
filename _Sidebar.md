@@ -25,6 +25,7 @@
   - [Architecture Diagram](/nicholasaleks/Damn-Vulnerable-Drone/wiki/System-Architecture#architecture-diagram)
 
 - [Attack Scenarios](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Attack-Scenarios)
-  - [Protocol Fingerprinting](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Protocol-Fingerprinting)
-  - [Wifi Analysis & Cracking](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Wifi-Analysis-&-Cracking)
+  - Reconnaissance
+    - [Protocol Fingerprinting](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Protocol-Fingerprinting)
+    - [Wifi Analysis & Cracking](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Wifi-Analysis-&-Cracking)
 
