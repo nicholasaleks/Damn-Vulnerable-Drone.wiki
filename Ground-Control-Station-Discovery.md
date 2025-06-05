@@ -54,7 +54,7 @@ The whole goal here is to witness both the source and destination for MAVLink te
 ---
 
 <details>
-<summary><strong>📶 Solution Guide (WiFi Mode)</strong></summary>
+<summary><strong>⚠️ Solution Guide (WiFi Mode)</strong></summary>
 
 <h3>Step 1. Ensure Docker Bridge Connection</h3>
 <p>Check your active interfaces:</p>
