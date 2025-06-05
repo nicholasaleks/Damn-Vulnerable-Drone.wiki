@@ -9,14 +9,17 @@ The focal point of your interaction, displaying the drone and its environment in
 
 Reset Simulator Button:
 Resets the simulator to its initial state, ideal for starting fresh experiments or resetting after the drone crashes.
+
 ![image](https://github.com/user-attachments/assets/10f19b8e-c36a-4220-bb1d-b2717858bdbf)
 
 Pause Simulator Button:
 Halts the simulation, allowing for paused observation and planning without losing progress.
+
 ![image](https://github.com/user-attachments/assets/1288ceda-aed0-42f0-8198-954b8f67a9a7)
 
 Reset Camera Button:
 Clicking this eyeball icon resets the camera to the default view in the Main Simulator Window, helpful for regaining orientation.
+
 ![image](https://github.com/user-attachments/assets/91dade25-f545-43b8-9cd6-57ef56d0b633)
 
 # Camera Navigation
