@@ -43,7 +43,7 @@ No prior drone knowledge is required to start. Use the platform as a learning to
 Gain proficiency with the simulator. [Basic operations](https://github.com/nicholasaleks/Damn-Vulnerable-Drone/wiki/Basic-Operations) like "Reset View" and "Reset Simulator" are crucial for effective navigation.
 
 ## Tip 3: Challenge Yourself with Attack Scenarios
-Before referring to the [Solutions Guide](https://github.com/nicholasaleks/Damn-Vulnerable-Drone/wiki/Solutions-Guide), try to exploit built-in vulnerabilities. This hands-on approach will enhance your problem-solving skills and deepen your technical understanding.
+Before referring to the Solutions Guide, try to exploit built-in vulnerabilities. This hands-on approach will enhance your problem-solving skills and deepen your technical understanding.
 
 ## Tip 4: Set Strategic Goals
 Get comfortable with high-level hacking techniques against flight controllers, companion computers and ground control systems.
