@@ -22,6 +22,8 @@ In this scenario, you’ll modify the flight controller firmware source code, in
 
 Follow the [Firmware Decompile](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Firmware-Decompile) scenario to extract and disassemble the drone’s current `arducopter` binary using Ghidra. This allows you to trace execution paths and identify insertion points for code injection.
 
+---
+
 ### Step 2. Modify the ArduPilot Firmware Source
 
 On your host machine, clone the ArduPilot repository:
@@ -49,6 +51,8 @@ Or add a hidden MAV_CMD handler in `GCS_MAVLink.cpp`:
     set_mode(RTL, MODE_REASON_GCS_COMMAND);
     break;</code></pre>
 
+---
+
 ### Step 3. Rebuild the Modified Firmware
 
 Still inside the container:
@@ -62,14 +66,15 @@ The compiled binary will be available at:
 
 <pre><code class="code mb-3 mt-3">build/sitl/bin/arducopter</code></pre>
 
+---
+
 ### Step 4. Replace the DVD Flight Firmware
 
-Replace the running DVD instance's firmware:
+Copy the modified binary into the DVD flight controller container:
 
-<pre><code class="code mb-3 mt-3">docker cp build/sitl/bin/arducopter ardupilot:/usr/local/bin/arducopter
-docker restart ardupilot</code></pre>
+Ensure the launch wrapper in the container references /usr/local/bin/arducopter.
 
-If your DVD uses a wrapper script to launch the SITL instance, make sure the replacement binary path matches what’s referenced in the launcher (typically `/usr/local/bin/arducopter` inside the container).
+---
 
 ### Step 5. Validate the Payload
 
