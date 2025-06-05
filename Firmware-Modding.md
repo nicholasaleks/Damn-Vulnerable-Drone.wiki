@@ -24,17 +24,14 @@ Follow the [Firmware Decompile](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Firmwa
 
 ### Step 2. Modify the ArduPilot Firmware Source
 
-In the DVD Docker environment:
+On your host machine, clone the ArduPilot repository:
 
-<pre><code class="code mb-3 mt-3">docker exec -it flight-controller bash
-cd /opt/ardupilot/ArduCopter</code></pre>
+Target a logic control point. Popular candidates include:
 
-Identify a logic control point to backdoor. Common choices include:
-
-- `ArduCopter/commands_logic.cpp`
-- `ArduCopter/mode_guided.cpp`
-- `GCS_MAVLink.cpp` (for custom MAV_CMD handlers)
-- `main.cpp` or `scheduler.cpp` (for global injections)
+- `mode_guided.cpp`
+- `mode_auto.cpp`
+- `GCS_Mavlink.cpp`
+- `commands.cpp`
 
 Example: Inject a malicious LAND trigger after 30 seconds of runtime:
 
