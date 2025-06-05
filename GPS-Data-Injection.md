@@ -96,7 +96,7 @@ Watch the GCS or MAVProxy console for:
 
 | Characteristic             | Protocol Tampering               | GPS Data Injection                      |
 |---------------------------|----------------------------------|-----------------------------------------|
-| Spoofed Identity          | Ground Control Station (GCS)     | Physical onboard sensor (GPS2)          |
+| Spoofed Identity          | Spoofed Drone Data Sent to GCS     | Physical onboard sensor (GPS2)          |
 | Data Type                 | Commands, SYS_STATUS, STATUSTEXT | Raw telemetry data (GPS_INPUT)          |
 | Layer Attacked            | Command/control logic            | EKF state estimation (sensor fusion)    |
 | Trust Level               | Medium (GCS ID)                  | High (sensor input, may override GPS1)  |
