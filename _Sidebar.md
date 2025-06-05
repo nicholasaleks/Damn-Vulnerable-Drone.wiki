@@ -42,3 +42,11 @@
     - [Satellite Spoofing](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Satellite-Spoofing)
     - [VFR HUD Spoofing](/nicholasaleks/Damn-Vulnerable-Drone/wiki/VFR-HUD-Spoofing)
     - [System Status Spoofing](/nicholasaleks/Damn-Vulnerable-Drone/wiki/System-Status-Spoofing)
+  - Denial of Service
+    - [Wifi Deauth Attack](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Wifi-Deauth-Attack)
+    - [Geofencing Attack](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Geofencing-Attack)
+    - [GPS Offset Glitching](/nicholasaleks/Damn-Vulnerable-Drone/wiki/GPS-Offset-Attack)
+    - [Flight Termination](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Flight-Termination-Attack)
+    - [Camera Feed ROS Topic Flooding](/nicholasaleks/Damn-Vulnerable-Drone/wiki/ROS-Topic-Flood-Attack)
+    - [Denial-of-Takeoff](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Denial-of-Takeoff)
+    - [Communication Link Flooding](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Communication-Link-Flooding)
