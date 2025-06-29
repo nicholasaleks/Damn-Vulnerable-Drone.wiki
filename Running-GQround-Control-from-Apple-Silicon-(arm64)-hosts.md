@@ -30,8 +30,11 @@ Fill in the comm details:
 ![Screenshot 2025-06-28 at 11 39 36 PM](https://github.com/user-attachments/assets/f9bb30cc-5a3b-4275-bb8f-880e8798ceef)
 
 Name: Damn Vulnerable Drone
+
 Type: UDP
+
 Port: 14550
+
 Automatically Connect on Start: True (optional)
 
 Press OK, then Connect
