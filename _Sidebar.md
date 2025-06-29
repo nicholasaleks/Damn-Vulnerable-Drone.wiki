@@ -24,6 +24,9 @@
 - [System Architecture](/nicholasaleks/Damn-Vulnerable-Drone/wiki/System-Architecture)
   - [Architecture Diagram](/nicholasaleks/Damn-Vulnerable-Drone/wiki/System-Architecture#architecture-diagram)
 
+- [Troubleshooting Guide](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Troubleshooting)
+  - [Running QGround Control from Apple Silicon (arm64) Hosts](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Running-QGround-Control-from-Apple-Silicon-(arm64)-hosts)
+
 - [Attack Scenarios](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Attack-Scenarios)
   - Reconnaissance
     - [Protocol Fingerprinting](/nicholasaleks/Damn-Vulnerable-Drone/wiki/Protocol-Fingerprinting)
