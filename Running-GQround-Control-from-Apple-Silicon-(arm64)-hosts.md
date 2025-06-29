@@ -17,13 +17,16 @@ Open QGroundControl.app.
 
 ### 3 Add the Damn Vulnerable Drone UDP link
 Click the gear ⚙︎ icon (top-left) → Application Settings.
+
 ![Screenshot 2025-06-28 at 10 24 46 PM](https://github.com/user-attachments/assets/bd9b839a-f648-42b7-ae95-b34fe6ac66b2)
 
 
 Select Comm Links → Add.
+
 ![Screenshot 2025-06-28 at 10 24 17 PM](https://github.com/user-attachments/assets/80ee54cc-ebcd-4659-88ed-eeea2bb84297)
 
 Fill in the comm details:
+
 ![Screenshot 2025-06-28 at 11 39 36 PM](https://github.com/user-attachments/assets/f9bb30cc-5a3b-4275-bb8f-880e8798ceef)
 
 Name: Damn Vulnerable Drone
