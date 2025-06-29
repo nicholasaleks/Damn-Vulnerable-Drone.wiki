@@ -3,7 +3,7 @@ The official QGroundControl release still ships only x86-64 Linux AppImages. If 
 The simplest, most reliable fix is to run QGroundControl natively on macOS and point it at the MAVLink telemetry that DVD already forwards out of Docker.
 
 ### 1. Install QGroundControl on macOS
-Download the latest QGroundControl.dmg from the official site:
+Download the latest QGroundControl.dmg onto your local macOS machine from the official site:
 [https://docs.qgroundcontrol.com/master/en/qgc-user-guide/getting_started/download_and_install.html](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/getting_started/download_and_install.html)
 
 Drag QGroundControl.app into Applications.
