@@ -2,7 +2,7 @@ The official QGroundControl release still ships only x86-64 Linux AppImages. If 
 
 The simplest, most reliable fix is to run QGroundControl natively on macOS and point it at the MAVLink telemetry that DVD already forwards out of Docker.
 
-### 1 Install QGroundControl on macOS
+### 1. Install QGroundControl on macOS
 Download the latest QGroundControl.dmg from the official site:
 [https://docs.qgroundcontrol.com/master/en/qgc-user-guide/getting_started/download_and_install.html](https://docs.qgroundcontrol.com/master/en/qgc-user-guide/getting_started/download_and_install.html)
 
@@ -11,11 +11,11 @@ Drag QGroundControl.app into Applications.
 On the first launch, macOS will warn that the app was downloaded from the internet.
 Go to System Settings ▸ Privacy & Security, scroll to the bottom, and click Allow Anyway.
 
-### 2 Start QGroundControl
+### 2. Start QGroundControl
 Open QGroundControl.app.
 (If prompted about network access, allow both incoming and outgoing connections.)
 
-### 3 Add the Damn Vulnerable Drone UDP link
+### 3. Add the Damn Vulnerable Drone UDP link
 Click the gear ⚙︎ icon (top-left) → Application Settings.
 
 ![Screenshot 2025-06-28 at 10 24 46 PM](https://github.com/user-attachments/assets/bd9b839a-f648-42b7-ae95-b34fe6ac66b2)
@@ -39,7 +39,7 @@ Automatically Connect on Start: True (optional)
 
 Press OK, then Connect
 
-### 4 (Optional) Load Damn Vulnerable Drone QGround Control Config file (.ini)
+### 4. (Optional) Load Damn Vulnerable Drone QGround Control Config file (.ini)
 
 The packaged qgc-container within working x86 versions of Damn Vulnerable Drone builds will use a configuration file (.ini) that you can find here:
 
@@ -49,7 +49,7 @@ Feel free to download that file and save it over the .ini found in your local ma
 ~/.config/org.qgroundcontrol
 
 
-### 4 Boot the Damn Vulnerable Drone
+### 5. Boot the Damn Vulnerable Drone
 
 The DVD startup scripts automatically create a telemetry route that sends MAVLink traffic to host.docker.internal:14550. (The hostname will be represented by IPV4 in the companion computer Web GUI telemetry page). Because QGC is listening on that port, it will attach as soon as the drone is booted.
 
