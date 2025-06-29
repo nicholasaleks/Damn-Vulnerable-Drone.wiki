@@ -39,6 +39,16 @@ Automatically Connect on Start: True (optional)
 
 Press OK, then Connect
 
+### 4 (Optional) Load Damn Vulnerable Drone QGround Control Config file (.ini)
+
+The packaged qgc-container within working x86 versions of Damn Vulnerable Drone builds will use a configuration file (.ini) that you can find here:
+
+[https://github.com/nicholasaleks/Damn-Vulnerable-Drone/blob/master/qgc/config/QGroundControl.ini](https://github.com/nicholasaleks/Damn-Vulnerable-Drone/blob/master/qgc/config/QGroundControl.ini)
+
+Feel free to download that file and save it over the .ini found in your local macos machine here:
+~/.config/org.qgroundcontrol
+
+
 ### 4 Boot the Damn Vulnerable Drone
 
 The DVD startup scripts automatically create a telemetry route that sends MAVLink traffic to host.docker.internal:14550. (The hostname will be represented by IPV4 in the companion computer Web GUI telemetry page). Because QGC is listening on that port, it will attach as soon as the drone is booted.
