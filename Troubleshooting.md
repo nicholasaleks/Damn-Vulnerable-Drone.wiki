@@ -40,6 +40,81 @@ When this issue occurs, Gazebo may crash silently or output errors. The DVD web 
 
 </details>
 
+<details>
+
+<summary>Solutions</summary>
+
+Ensure your host GPU meets the requirements and try enabling VirtualBox/VMware 3D acceleration and PCIe GPU passthrough (if using a hypervisor that supports it). Allocate sufficient video memory to the VM (DVD suggests ~2 GB of virtual video memory. If using an NVIDIA GPU on Linux, install Docker’s NVIDIA container toolkit to pass the GPU to containers. After fixing GPU support, restart the DVD containers. The “Initial Boot” button should become enabled once Gazebo starts correctly and signals that the world is loaded.
+
+</details>
+
+## Web Interface & Container Issues
+
+<details>
+
+<summary>Web UI Container Not Running</summary>
+
+If you don’t see the DVD management web interface at all (nothing on port 8000), it means the simulator web container isn’t up. First, run docker compose ps (or docker ps) to check container statuses. If the web container exited, inspect its logs (dvd.log) for errors. Port binding issues (as discussed earlier) are one cause. Another could be missing dependencies or improper startup sequence. On Kali, ensure you ran the install.sh script completely, pull the latest docker images `docker compose pull` and then used start.sh to launch all containers in the correct order.
+
+</details>
+
+<details>
+
+<summary>Port Binding Errors</summary>
+
+As mentioned, the web container may log an error like “Address already in use” for port 8000 or 3000. In that case, confirm no other process on the Kali VM or host is using those ports. Common culprits are other web servers or dev tools. Stopping those will free the port. After freeing or changing the port, restart the DVD environment (stop.sh then start.sh). The web interface should come up on the designated port (check http://localhost:8000 or your VM’s IP).
+
+</details>
+
+<details>
+
+<summary>No Video or Telemetry</summary>
+
+If the web UI loads but certain features don’t (e.g., no camera stream or no telemetry data), verify all four DVD containers are running (flight-controller, companion-computer, ground-control-station, simulator). A stopped flight-controller container, for example, would prevent telemetry. Use docker compose ps to see if any container exited unexpectedly. If so, inspect its logs. Networking issues can also block telemetry; the containers are connected via a Docker network, so ensure Docker’s network is intact (again, a Docker service restart can help if things are stuck).
+
+</details>
+
+## Drone Arming & Takeoff Issues
+
+Sometimes the DVD simulation boots, but the drone will not arm or take off when you click “Arm & Takeoff” in the web console. Common causes and fixes include:
+
+<details>
+
+<summary>GPS Signal and Pre-Arm Checks</summary>
+
+In simulation (Software-In-The-Loop), the drone still adheres to ArduPilot’s pre-arm safety checks. One typical message is “PreArm: Need 3D Fix” or “AHRS: waiting for home” – this means the flight controller is waiting for a GPS lock before arming
+[ardupilot.org](https://ardupilot.org/copter/docs/common-prearm-safety-checks.html#:~:text=If%20indoors%2C%20go%20outside,see%20AHRS_EKF_TYPE). In SITL, the GPS is simulated, but it may take a minute or two after boot to register a 3D fix. Solution: simply wait for the GPS lock; you’ll know it’s ready when the HUD in QGroundControl or the console indicates a position or the pre-arm message disappears. Do not bypass safety checks unless absolutely necessary – the ArduPilot docs strongly recommend against disabling arming checks except for bench testing
+[ardupilot.org](https://ardupilot.org/copter/docs/common-prearm-safety-checks.html#:~:text=Warning), as it can mask real issues.
+
+</details>
+
+<details>
+
+<summary>Check Gazebo Status</summary>
+
+If the drone still refuses to arm after waiting, ensure the Gazebo simulation isn’t paused. If you inadvertently paused the physics in Gazebo (for example, via its UI or if the sim froze), the drone’s state might not update. Unpause the simulator and try arming again. The DVD web UI may have an indicator for simulation state, or you can open the Gazebo client to confirm it’s running in real-time.
+
+</details>
+
+<details>
+
+<summary>Use QGroundControl for Feedback</summary>
+
+It can help to connect QGroundControl (the Ground Control Station software) to the simulation to see detailed status messages. QGC will show any pre-arm error in red text (e.g., compass calibration needed, GPS fix, etc.). This can pinpoint why the drone won’t arm. DVD includes a one-click QGC, but if that isn’t working (especially on Mac hosts, see below), you can run QGC externally and connect to DVD’s MAVLink stream. Once you resolve the indicated issue (e.g., waiting longer for GPS or recalibrating sensors if that were an issue), the drone should arm and take off by clicking the “Arm & Takeoff” again.
+
+</details>
+
+<details>
+
+<summary>Stuck Arming Issue</summary>
+
+In some rare cases, the drone might get stuck in a state where it still won’t arm even after GPS fix. If this happens, try a full restart of the simulation (stop all containers and start again). Occasional initialization glitches can occur; a clean start often resets the environment.
+
+</details>
+
+## Crash and Reset (Drone Position) Issues
+
+
 
 Troubleshooting QGround Control Issues
 
