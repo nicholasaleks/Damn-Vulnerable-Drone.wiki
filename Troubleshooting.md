@@ -114,7 +114,31 @@ In some rare cases, the drone might get stuck in a state where it still won’t 
 
 ## Crash and Reset (Drone Position) Issues
 
+If you crash the drone in the simulator or it falls to the ground, you might notice that upon rebooting the simulator, the drone does not return to the original launch pad coordinates (0,0). Instead, it seems to respawn where it last crashed. This is a known quirk of the current DVD simulation:
 
+<details>
+
+<summary>Cause</summary>
+
+The simulation state (especially the world or drone’s last location) isn’t fully resetting on a simple reboot or re-arm. The virtual world remembers the last position. This can be confusing when practicing scenarios, since you expect the drone back at the start.
+
+</details>
+
+<details>
+
+<summary>Workaround</summary>
+
+The reliable way to reset the drone to the launch pad is to stop and restart the entire simulator. Use the stop.sh script to bring down all Docker containers, then start.sh to bring them back up fresh. This forces Gazebo to reload the world from scratch. After a full restart, the drone will spawn at the origin point (on the launch pad) as expected.
+
+</details>
+
+<details>
+
+<summary>Tip</summary>
+
+Avoiding crashes is ideal (to save time), but DVD is meant for hacking and may crash during experimentation. When it does, just remember to reset fully. In future updates, the developers might address this reset behavior, but for now a manual restart is the clean solution.
+
+</details>
 
 Troubleshooting QGround Control Issues
 
