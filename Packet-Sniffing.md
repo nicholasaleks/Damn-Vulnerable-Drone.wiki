@@ -52,7 +52,7 @@ Generate the MAVLink WLua libraries:
 
 ### Step 4. Update Wireshark Plugin
 
-Update the plugin to specify MAVLink UDP ports:
+Update the plugin to specify MAVLink UDP ports. The last few lines of the plugin file specify the ports to be monitored.:
 
 <pre><code class="code mb-3 mt-3">local udp_dissector_table = DissectorTable.get("udp.port")
 udp_dissector_table:add(14550, mavlink_proto)
@@ -120,6 +120,8 @@ pip install -r pymavlink/requirements.txt
 ---
 
 ### Step 5. Update Wireshark Plugin
+
+The last few lines of the plugin file mavlink_2_common.lua specify the ports to be monitored.
 
 <pre><code class="code mb-3 mt-3">local udp_dissector_table = DissectorTable.get("udp.port")
 udp_dissector_table:add(14550, mavlink_proto)
