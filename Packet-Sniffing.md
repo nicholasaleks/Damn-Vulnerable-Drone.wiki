@@ -34,7 +34,9 @@ Install MAVLink following the official guide:
 <pre><code class="code mb-3 mt-3">sudo apt install python3 python3-pip
 git clone https://github.com/mavlink/mavlink.git --recursive
 cd mavlink
-python3 -m pip install -r pymavlink/requirements.txt
+python3 -m venv mavenv
+source mavenv/bin/activate
+pip install -r pymavlink/requirements.txt
 </code></pre>
 
 ---
