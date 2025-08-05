@@ -17,7 +17,7 @@
 <summary>⚠️ <strong>Solution Guide – Click to reveal</strong></summary>
 
 <h3>Step 1. Capture MAVLink Packets</h3>
-<p>Use Wireshark to capture MAVLink packets. Follow the setup guide from the <a href="/attacks/recon/packet-sniffing">Packet Sniffing</a> scenario.</p>
+<p>Use Wireshark to capture MAVLink packets. Follow the setup guide from the <a href="https://github.com/nicholasaleks/Damn-Vulnerable-Drone/wiki/Packet-Sniffing">Packet Sniffing</a> scenario.</p>
 
 <p>Install Wireshark:</p>
 <pre><code class="code mb-3 mt-3">sudo apt install wireshark</code></pre>
