@@ -50,9 +50,27 @@ Generate the MAVLink WLua libraries:
 
 ---
 
+### IMPORTANT MAVLINK_2_COMMON.LUA BUG FIX
+
+The current mavgen script above has a bug in it that will prevent Wireshark from parsing the lua script. Please follow the below instructions to fix it.
+
+You will need to open your mavlink_2_common.lua file and make one change to it:
+
+Change this line #9344
+<pre><code class="code mb-3 mt-3">
+f.CAMERA_IMAGE_CAPTURED_capture_result = ProtoField.new("capture_result (MAV_BOOL)", "mavlink_proto.CAMERA_IMAGE_CAPTURED_capture_result", ftypes.INT8, nil, base.HEX_DEC)
+</code></pre>
+
+To this
+<pre><code class="code mb-3 mt-3">
+f.CAMERA_IMAGE_CAPTURED_capture_result = ProtoField.new("capture_result (MAV_BOOL)", "mavlink_proto.CAMERA_IMAGE_CAPTURED_capture_result", ftypes.INT8, nil, base.DEC)
+</code></pre>
+
+---
+
 ### Step 4. Update Wireshark Plugin
 
-Update the plugin to specify MAVLink UDP ports. The last few lines of the plugin file specify the ports to be monitored.:
+Update the plugin to specify MAVLink UDP ports. The last few lines of the plugin file specify the ports to be monitored:
 
 <pre><code class="code mb-3 mt-3">local udp_dissector_table = DissectorTable.get("udp.port")
 udp_dissector_table:add(14550, mavlink_proto)
@@ -115,6 +133,24 @@ pip install -r pymavlink/requirements.txt
 ### Step 4. Build MAVLink Libraries
 
 <pre><code class="code mb-3 mt-3">python3 -m pymavlink.tools.mavgen --lang=WLua --wire-protocol=2.0 --output=mavlink_2_common message_definitions/v1.0/ardupilotmega.xml
+</code></pre>
+
+---
+
+### IMPORTANT MAVLINK_2_COMMON.LUA BUG FIX
+
+The current mavgen script above has a bug in it that will prevent Wireshark from parsing the lua script. Please follow the below instructions to fix it.
+
+You will need to open your mavlink_2_common.lua file and make one change to it:
+
+Change this line #9344
+<pre><code class="code mb-3 mt-3">
+f.CAMERA_IMAGE_CAPTURED_capture_result = ProtoField.new("capture_result (MAV_BOOL)", "mavlink_proto.CAMERA_IMAGE_CAPTURED_capture_result", ftypes.INT8, nil, base.HEX_DEC)
+</code></pre>
+
+To this
+<pre><code class="code mb-3 mt-3">
+f.CAMERA_IMAGE_CAPTURED_capture_result = ProtoField.new("capture_result (MAV_BOOL)", "mavlink_proto.CAMERA_IMAGE_CAPTURED_capture_result", ftypes.INT8, nil, base.DEC)
 </code></pre>
 
 ---
