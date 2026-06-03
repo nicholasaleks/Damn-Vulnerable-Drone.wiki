@@ -169,8 +169,6 @@ if __name__ == '__main__':
   <li>Defenders can't tell the difference between web-UI clicks and rogue-publisher injection: the <code>gimbal_bridge</code> subscriber sees the same <code>Vector3</code> either way.</li>
 </ul>
 
-</details>
-
 # Why This Works
 
 ROS 2 inherits DDS's open-by-default trust model. A participant that knows the domain ID, topic name, message type, and a compatible QoS profile can publish — there is no certificate, no token, no signature check. The defence is SROS 2, which signs every participant's identity and lets the enclave specify allowed publish/subscribe topics — but few production deployments actually enable it, and even when they do, the keystore is often readable by anyone who pops a shell on the robot.
@@ -181,3 +179,5 @@ The same technique applies, unchanged, to:
 - `/imu/data` (`sensor_msgs/msg/Imu`) — induce bad attitude estimates
 - `/odom` (`nav_msgs/msg/Odometry`) — confuse localisation
 - Any custom command topic — issue motion commands the operator did not authorise
+
+</details>
